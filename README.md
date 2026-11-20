@@ -1,91 +1,114 @@
-# Predicting Convergence and Divergence A Priori in Extended Collatz Mappings
+# Signature Classification and Drift Bounds in Extended Collatz Mappings
 
-**License:** MIT | **Core Architecture:** C++17 (Arbitrary-Precision, O(1) Memory, SHA-256 Cryptographic Sealing)
+**License:** MIT | **Core Architecture:** C++17 (Arbitrary-Precision GMP, O(1) Memory, SHA-256 Cryptographic Sealing) | **Formal Verification:** Lean 4 (`Zero Sorries`)  
 **Preprint:** [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21996041.svg)](https://doi.org/10.5281/zenodo.21996041)
 
-*Can the macroscopic fate of a discrete dynamical system be mathematically predicted prior to any path-dependent computation?* 
+*Can the macroscopic drift of a broad asymmetric Collatz family be classified a priori—separating a rigid, unconditional algebraic skeleton from a single falsifiable dynamical conjecture?*
 
-To answer this, we introduce **Arithmetic Chiral Topodynamics (ACT)**—an innovative, deterministic methodology that completely redefines the study of the Extended Collatz Family.
+To address this, we introduce **Arithmetic Chiral Topodynamics (ACT)**—a deterministic analytical and computational framework for the **Extended Collatz Function (ECF)**.
 
-For decades, the mathematical community has treated the classic 3x+1 problem and generalized Nx+p mappings as fragmented, unpredictable puzzles, heavily reliant on step-by-step stochastic tracking. The ACT framework fundamentally shifts this paradigm, transitioning the study of Collatz-like mappings from path-dependent numerical tracking into a predictable, macroscopic topological architecture.
+For decades, the classical `3x+1` problem and generalized `Nx+p` mappings have been studied primarily as single-rule iterations. By extending single-rule Collatz maps to a modulo-4 branch-asymmetric architecture, ACT separates exact modular routing and asymptotic offset decay from the unresolved orbitwise frequency-realization problem.
 
-This repository hosts the theoretical groundwork, Lean 4 formal proofs, and the arbitrary-precision C++ engines of the ACT framework. By replacing guesswork with strict algebraic geometry, the Net Drift Discriminant (Δ*), and machine-verified logic, ACT isolates the exact **524 negative-drift signature classes** out of the infinite computational universe.
+This repository hosts the preprint, the Lean 4 formalization module (`ACT_Conservation.lean`), and the arbitrary-precision C++17 engine (`AACC_Crucible_v6.10.cpp`). Using the Topological Drift Discriminant (**Δ<sup>∗</sup>**) and machine-checked finite arithmetic lemmas, ACT unconditionally isolates the exact **524 signed negative-drift multiplier–residue signature classes** globally out of the infinite parameter space.
 
-Included here is the **AACC Crucible Fuzzer (v6.10)**—a weaponized computational engine built to simulate, fuzz, and definitively dissect the Extended Collatz Function (ECF) with Tri-State Cryptographic Outcome Records. 
-*(Note: AACC stands for **Absolute Asymptotic Convergence Condition**, the fundamental macroscopic limit this engine is built to test, verify, and mathematically enforce.)*
- 
-## 1. A Deterministic Special Case within Conway’s Generalized Collatz Mappings
+Included here is the **AACC Crucible Fuzzer (v6.10)**—a hardened arbitrary-precision computational engine built to stress-test, dissect, and attempt to falsify the Extended Collatz Function (ECF) with Tri-State Cryptographic Outcome Records.  
+*(Note: AACC stands for **Absolute Asymptotic Convergence Condition** / Conjecture 1—the explicit stationary-frequency realization conjecture that this engine is built to stress-test and attempt to falsify.)*
 
-In 1972, John Horton Conway established a monumental proof: generalized Collatz mappings are Turing-complete, rendering their macroscopic trajectories algorithmically undecidable. To achieve this, Conway utilized fractional mappings to construct linguistic FRACTRAN machines disguised as dynamical systems. 
+---
 
-The ACT framework does not dispute this overarching undecidability; rather, it isolates a profound, highly structured special case. By strictly enforcing the physical iron law of the classic Collatz system—**pure integer arithmetic and absolute parity-driven reduction (always x/2 if even)**—within a restricted Modulo-4 architecture, the system is stripped of its Turing-complete chaos. 
+## 1. A Structured Two-Branch Subclass within Generalized Collatz Mappings
 
-Within this specific boundary, computational irreducibility collapses. What remains is no longer an unpredictable stochastic process, but a fully deterministic algebraic geometry problem.
+In 1972, John Horton Conway proved that sufficiently general residue-dependent rational-affine iterations are Turing-complete, rendering their global halting behavior algorithmically undecidable; Kurtz and Simon (2007) subsequently showed that universal reachability in a natural generalized Collatz class is Π₂⁰-complete.
 
-## 2. The Extended Collatz Function (ECF) & The Cosmic Scale
+The ACT framework does not dispute these undecidability theorems for rational residue-dependent classes. Instead, it isolates a tightly constrained integer-affine two-branch subclass—preserving pure integer arithmetic and uniform parity-driven halving (`x ↦ x/2` for all even `x`)—within a modulo-4 architecture. Within this subclass, an unconditional algebraic skeleton emerges, reducing the remaining asymptotic classification to a single concrete orbitwise frequency-realization question (Conjecture 1).
 
-The Extended Collatz Function system is denoted as **ECF(N₁x+p₁, N₂x+p₂)** and is defined by:
-* `f(x) = N₁x + p₁` (when `x ≡ 1 mod 4`)
-* `f(x) = N₂x + p₂` (when `x ≡ 3 mod 4`)
-* `f(x) = x / 2` (when `x` is even)
+---
 
-*(Where N₁, N₂, p₁, p₂ are any odd integers, and the starting seed x₀ is any non-zero integer).*
+## 2. The Extended Collatz Function (ECF) & Backward Compatibility
 
-**The "USB" Backward Compatibility:**
-To prevent any misconception that ECF is an unrelated arbitrary invention, it is engineered with absolute mathematical backward compatibility. The ACT framework expands the analytical horizon of discrete dynamical systems from a single planet to an entire galaxy:
-* **USB 1.0 (The Earth — Classic 3x+1):** By setting N₁ = N₂ = 3 and p₁ = p₂ = 1, the modulo-4 branches merge seamlessly back into the original 3x+1 operation.
-* **USB 2.0 (The Solar System — Generalized Nx+p):** By setting N₁ = N₂ = N and p₁ = p₂ = p, the system flawlessly replicates any standard symmetric Collatz-type mapping.
-* **USB 3.0 (The Galaxy — The True ECF):** The ultimate, comprehensive architecture encompassing asymmetric configurations (N₁ ≠ N₂ or p₁ ≠ p₂). By treating symmetric maps merely as localized subsets, this overarching framework unlocks the vast, uncharted computational universe of Chiral Non-Commutativity and topological phase transitions.
+The Extended Collatz Function is denoted as **ECF(N₁x + p₁, N₂x + p₂)** and is defined on **ℤ** by `T(0) = 0` and, for `x ≠ 0`:
+* `T(x) = N₁x + p₁` (when `x ≡ 1 mod 4`)
+* `T(x) = N₂x + p₂` (when `x ≡ 3 mod 4`)
+* `T(x) = x / 2` (when `x ≡ 0 mod 2`)
+
+*(Where `N₁, N₂ ∈ ℤ_odd \ {0}` and `p₁, p₂ ∈ ℤ_odd` are odd integers, and the starting seed `x₀` is any non-zero integer.)*
+
+**Backward Compatibility ("USB" Hierarchy):**
+Rather than an isolated toy map, ECF strictly embeds classical Collatz families as symmetric special cases:
+* **USB 1.0 (Classic `3x+1`):** Setting `N₁ = N₂ = 3` and `p₁ = p₂ = 1` merges the modulo-4 branches back into the classical Collatz map.
+* **USB 2.0 (Symmetric `Nx+p`):** Setting `N₁ = N₂ = N` and `p₁ = p₂ = p` recovers any standard symmetric Collatz-type mapping.
+* **USB 3.0 (Asymmetric ECF):** Allowing `N₁ ≠ N₂` or `p₁ ≠ p₂` reveals **Chiral Non-Commutativity** (`ECF(A, B) ≠ ECF(B, A)`) and quantized routing phase transitions obscured in single-rule formulations.
+
+---
 
 ## 3. Chiral Non-Commutativity & The Deterministic Sandwich
 
-While symmetric baselines (like 3x+1 or 3x-1) appear mysterious on their own, generating an asymmetric hybrid shatters the illusion, revealing them as symmetric states perfectly sandwiched between two 100% unconditional deterministic extremes:
+While symmetric baselines (like `3x+1` or `3x-1`) sit at the balanced Regime II midpoint (`ρ = 2`), pairing `3x+1` and `3x-1` across the two modulo-4 odd branches exposes two unconditional deterministic extremes:
 
-* **The Absolute Expansion Wall (Paradox of Repulsion):** `ECF(3x-1, 3x+1)` triggers astonishing unconditional divergence. Every single odd iterate strictly increases in magnitude without needing any statistical assumptions.
-* **The Absolute Contraction Wall (Paradox of Capture):** Reversing the modular assignments to `ECF(3x+1, 3x-1)` establishes an unconditional deterministic contraction. Every single odd iterate strictly decreases, forcing 100% convergence to trivial base cycles. 
+* **The Repulsion Extreme (Regime I, `ρ = 1`):** `ECF(3x-1, 3x+1)` routes both odd branches into the single-halving gateway `4k+2`. Every odd iterate with `|x| > 1` strictly increases in magnitude (`|(3x ± 1)/2| > |x|`), forcing unconditional divergence on all orbits outside the fixed points `±1`.
+* **The Capture Extreme (Regime III, `ρ = 3`):** Swapping the branches to `ECF(3x+1, 3x-1)` routes both odd branches into the multi-halving sink `4k` (`v₂ ≥ 2`). Every odd iterate with `|x| > 1` strictly decreases in magnitude (`|(3x ± 1)/4| < |x|`), guaranteeing unconditional convergence to finite cycles.
 
-This empirical reality, where `ECF(A, B) ≠ ECF(B, A)`, proves the existence of a discrete chiral non-commutative structure. The fate of classical 3x+1 is thus determined by whether its trajectory achieves a balanced 1/2 frequency coupling between these two deterministic extremes.
+Because `ECF(A, B) ≠ ECF(B, A)`, the classical `3x+1` drift `Δ*sym(3) = log₂(3) - 2` is literally the exact arithmetic mean of these two chiral extremes (`Δ*sym(N) = [Δ*upper(N) + Δ*lower(N)] / 2`).
 
-## 4. The Universal Topological Invariant (Δ*) & The 524-Class Skeleton
+---
 
-To formalize this mechanism, we derive a universal topological invariant that governs all ECF systems, the **Net Drift Discriminant (Δ*)**. 
+## 4. The Topological Drift Invariant (Δ<sup>∗</sup>) & The 524-Class Skeleton
 
-**Δ* = log₂√(|N₁ · N₂|) - ρ(C₁, C₂)** 
+Under the 2-adic Haar coarse-grained routing model, the modulo-4 routing signatures `Cᵢ = (Nᵢ + pᵢ) mod 4 ∈ {0, 2}` determine a unique stationary distribution with odd-branch equipartition (`π₁ = π₃`) and quantized even-to-odd ratio:
 
-> **Determining Quantized Lattice Gravity ρ(C₁, C₂):**
-> Evaluated via the modulo-4 routing signatures `Cᵢ = (Nᵢ + pᵢ) mod 4 ∈ {0, 2}`. The stationary even-to-odd operation ratio is given by the exact closed-form linear identity:
-> 
-> **ρ(C₁, C₂) = 2 + (C₂ - C₁) / 2 ∈ {1, 2, 3}**
-> 
-> * **Regime I (ρ=1):** (C₁, C₂) = (2, 0)
-> * **Regime II (ρ=2):** (C₁, C₂) = (2, 2) or (0, 0)
-> * **Regime III (ρ=3):** (C₁, C₂) = (0, 2)
+> **ρ(C₁, C₂) = 2 + (C₂ − C₁) / 2 ∈ {1, 2, 3}**
+>
+> * **Regime I — Chiral Repulsion (`ρ = 1`):** `(C₁, C₂) = (2, 0)`
+> * **Regime II — Symmetric Split (`ρ = 2`):** `(C₁, C₂) ∈ {(0, 0), (2, 2)}`
+> * **Regime III — Chiral Capture (`ρ = 3`):** `(C₁, C₂) = (0, 2)`
 
-Δ* acts exactly like the discriminant (b² - 4ac) in quadratic equations, predicting the system's macroscopic phase:
+Combining this stationary ratio with the unconditional Cesàro vanishing of the affine offsets `(p₁, p₂)` along every infinite nonperiodic zero-avoiding orbit (Theorem 3) yields the **Topological Drift Discriminant (Δ<sup>∗</sup>)**:
 
-* **If Δ* < 0 (The 524 Negative-Drift Skeleton):** The mathematical bounds enforce `|N₁·N₂| ≤ 63`. Out of the infinite parameter space, exactly **524 signed multiplier-residue signature classes** possess this negative drift. All trajectories within these systems unconditionally condense into a finite periodic loop or hit zero.
-* **If Δ* > 0 (Strict Divergence & The Golden Cage):** Any trajectory in this phase will undergo strict mathematical divergence to infinity along its odd-return subsequence, *unless* it gets captured by a finite Diophantine ceiling limit near the origin (the bounded "Golden Cage" $R_{cycle}$).
+**Δ<sup>∗</sup> = log₂√(|N₁ · N₂|) − ρ(C₁, C₂) ≠ 0**
 
-## 5. Formal Verification (Lean 4)
-The modulo-4 chiral phase-shift identities, translational invariance, macroscopic flow conservation laws, closed-form quantized lattice gravity `ρ(C₁, C₂) = 2 + (C₂ - C₁) / 2`, the odd-product parity barrier (Δ* ≠ 0), and the exact 63-multiplier ceiling have been formally verified with zero axioms/sorries using the **Lean 4 theorem prover** (`ACT_Conservation.lean`).
+*(By the Odd-Product Parity Barrier, `|N₁ · N₂|` is odd while `4^ρ ∈ {4, 16, 64}` is even, so Δ<sup>∗</sup> never vanishes.)*
 
-## 6. The Crucible Fuzzer (v6.10): Engineering Highlights
-The included C++ engine (`AACC_Crucible_v6.10.cpp`) is not a simple script; it is a hardened, arbitrary-precision Topodynamic Fuzzer built with GMP (`mpz_class`) to withstand extreme computational stress:
-* **Tri-State Cryptographic Outcome Records:** Every finite-horizon run is classified and sealed with embedded SHA-256 digests. It outputs `[C]` for Canonical Cycle Certificates, `[Z]` for Terminal Zero-Absorption Witnesses, and `[U]` for Finite-Horizon Unresolved Records (sustained exponential growth).
-* **O(1) Memory Anatomy Trace:** Utilizes Floyd's Tortoise and Hare algorithm synchronized with cryptographic hashing to extract massive cycles without RAM exhaustion.
-* **Numerical Cesàro Term Evaluation:** Directly calculates the exact normalized logarithmic contribution of the affine offsets, proving the structural decay of perturbation dynamically.
-* **4096-Cell Bounding Matrix Scanner:** Automatically sweeps the complete 64x64 grid of the first-quadrant parameter space at arbitrary seed magnitudes to generate flawless 131/131 negative-drift outcome resolutions.
+* **Unconditional 524-Class Negative-Drift Skeleton (Δ<sup>∗</sup> < 0):** Independently of any dynamical conjecture, `Δ<sup>∗</sup> < 0` holds if and only if `|N₁ · N₂| < 4^ρ ≤ 64`, forcing `|N₁ · N₂| ≤ 63` and isolating exactly **524 signed multiplier–residue signature equivalence classes** globally (`131` per sign quadrant: `3` in Regime I, `36` in Regime II, `92` in Regime III).
+* **Conditional Dynamical Trichotomy (Under Conjecture 1 / AACC):**
+  * **If Δ<sup>∗</sup> < 0:** Conjecture 1 rules out persistent infinite nonperiodic zero-avoiding orbits; every integer trajectory must reach `0` or become eventually periodic (Theorem 5).
+  * **If Δ<sup>∗</sup> > 0:** Every orbit either reaches `0`, enters a periodic cycle (subject to the fixed-signature Diophantine ceiling `x_min ≤ R_cycle(m₁, m₂, n)` of Proposition 3), or diverges to infinity along its odd-return subsequence.
+
+---
+
+## 5. Formal Verification (`Lean 4`)
+
+Eight finite modular and integer arithmetic lemmas supporting Theorems 1, 2, 6, Lemma 1, and Corollary 1—covering the `+2 (mod 4)` chiral phase shift on `4k+3`, modulo-4 lattice translational invariance, symmetric split invariance, closed-form quantization of `ρ(C₁, C₂)`, stationary regime arithmetic, the bit-twin gateway congruence core, the odd-product parity barrier (`Δ<sup>∗</sup> ≠ 0`), and the `|P| ≤ 63` negative-drift multiplier ceiling—are formalized in **`ACT_Conservation.lean`** using Lean 4 (`ring`, `omega`, `norm_num`) with **zero `sorry` placeholders**.
+
+*(Note: The Lean 4 module mechanically checks these eight finite arithmetic lemmas; the 2-adic Haar construction, analytical Cesàro limit, and conditional dynamical theorems remain conventional mathematical proofs.)*
+
+---
+
+## 6. The Crucible Fuzzer (`v6.10`): Engineering Highlights
+
+The standalone C++17 engine (`AACC_Crucible_v6.10.cpp`) is built with GMP (`mpz_class`) to execute reproducible finite-horizon falsification tests:
+* **Tri-State Cryptographic Outcome Records:** Every finite-horizon run is classified and sealed with embedded SHA-256 digests over canonical ASCII byte strings: `[C]` Canonical Cycle Certificates, `[Z]` Terminal Zero-Absorption Witnesses, and `[U]` Finite-Horizon Unresolved Records (non-closure reports, not proofs of divergence).
+* **O(1) Memory Anatomy Trace:** Combines Floyd's tortoise-and-hare cycle detection with streaming gateway diagnostics to extract long cycles (including `λ > 390,000` macroscopic orbits) without RAM exhaustion.
+* **Empirical Cesàro Perturbation Tracking:** Directly logs the exact normalized logarithmic offset contribution along trajectories (whose asymptotic decay to zero is proved unconditionally in Theorem 3).
+* **Complete 4,096-Cell First-Quadrant Bounding Matrix Scanner:** Algebraically classifies the full `64 × 64` grid (`N₁, N₂ ∈ {1, 3, …, 63}`) and executes all `131` negative-drift classes, achieving `131 / 131` finite-horizon resolution (`[C]` or `[Z]`) across multi-thousand-digit seeds (`3,004` and `12,004` digits).
+
+---
 
 ## 7. The AACC Challenge (The Grail Hunt)
-We invite the global hacker and mathematical communities to test the predictive power of this framework. 
 
-**The Challenge:** Find a single generalized ECF configuration (N₁, N₂, p₁, p₂) and a starting seed x₀ such that **Δ* < 0**, but the trajectory strictly diverges to infinity, escaping the predicted AACC limits.
+We place **Conjecture 1 (AACC)** before the mathematical and computational communities as an explicit, falsifiable target: verify it, sharpen it, or break it.
 
-If a valid counter-example is found, the determinism of this framework must be revised. So far, extensive arbitrary-precision fuzzing across multi-million-step trajectories and 100,000+ digit seeds strictly supports the AACC without a single exception. 
-*(If you hunt the Grail, please open an issue specifying N₁, N₂, p₁, p₂, and the seed x₀ with its cryptographic outcome hash).*
+**The Challenge:** Because bounded integer orbits under a deterministic map are necessarily eventually periodic by the pigeonhole principle, refuting the predicted classification requires either:
+1. Exhibiting a certified **unbounded orbit** inside any of the **524 negative-drift signature classes** (`Δ<sup>∗</sup> < 0`), or
+2. Analytically constructing an infinite zero-avoiding trajectory whose structural lock—unlike the finite Mersenne transient of Proposition 4—sustains a **persistent frequency bias** (`limsup |m₁/m − 1/2| > 0` or `limsup |n/m − ρ| > 0`) indefinitely.
+
+So far, finite-horizon arbitrary-precision sweeps across all `131` first-quadrant negative-drift classes, `100,001`-digit mixed-sign trajectories, and Mersenne seeds up to `2^(10⁷) − 1` remain consistent with AACC without exception.  
+*(If you find a candidate counterexample or an anomalous `[U]` record in a `Δ<sup>∗</sup> < 0` system, please open an issue specifying `N₁, N₂, p₁, p₂`, the exact seed `x₀`, step horizon, and SHA-256 record.)*
+
+---
 
 ## 8. Usage & Compilation
-**Requirements:** C++17 Compiler (GCC/Clang), GMP Library (`libgmp-dev`).
+
+**Requirements:** C++17 Compiler (Clang/GCC), GMP Library (`libgmp-dev`).
 
 ```bash
 # Compile with maximum optimization
@@ -93,13 +116,3 @@ clang++ -O3 -std=c++17 -pthread AACC_Crucible_v6.10.cpp -lgmpxx -lgmp -o aacc_v6
 
 # Execute the Fuzzer
 ./aacc_v6
-
-9. No Supercomputer Required: The Pocket Fuzzer (Mobile Deployment)
-Traditional Collatz verification and massive trajectory fuzzing are notoriously elitist—they typically require heavy desktop setups, Linux environments, or university server clusters just to handle the exponential digit expansion.
-Because the AACC Crucible is engineered with strict O(1) memory complexity and hyper-optimized GMP arithmetic, it completely shatters this hardware barrier. You do not need a research grant, a mainframe, or even a laptop to hunt for the Grail. You can run this exact engine on a standard mid-range smartphone (e.g., Google Pixel 6) and flawlessly execute a 10-million-step macroscopic sweep on a 10,000-digit seed without crashing your device.
-Zero Terminal Commands. One-Click Deploy:
-If you want to stress-test the math but don't want to deal with bash commands, GCC installations, or Linux dependencies, you can deploy the Fuzzer directly from your phone in three steps:
-Download a Mobile C++ IDE: Install an app that supports the GMP library out-of-the-box (e.g., CxxDroid for Android).
-Copy & Paste: Open the app and paste the entire AACC_Crucible_v6.10.cpp source code into the editor.
-Press Run: Hit the compile/play button. The interactive UI will launch immediately.
-Take the deterministic universe with you. Hunt for anomalies on your commute, and let your pocket device challenge a century-old mathematical mystery.
