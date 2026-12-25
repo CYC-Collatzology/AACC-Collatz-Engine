@@ -165,6 +165,6 @@ If you test, extend, or challenge this framework, please cite the canonical Zeno
   publisher    = {Zenodo},
   version      = {1.0},
   doi          = {10.5281/zenodo.25547928},
-  url          = {[https://doi.org/10.5281/zenodo.25547928](https://doi.org/10.5281/zenodo.25547928)}
+  url          = {https://doi.org/10.5281/zenodo.25547928}
 }
 ```
