@@ -91,7 +91,7 @@ Part II of the monograph proves unconditionally that for every system in all 524
 └──────────────────────────────────────────────────────────┘
 ```
 
-*(Under a deterministic map on `ℤ`, boundedness is equivalent to every orbit entering a finite cycle, including the fixed point `0`. If proved, universal boundedness across all 524 classes reduces to a strict `O(1)` bit-level decision check.)*
+*(Under a deterministic map on `ℤ`, boundedness is equivalent to every orbit entering a finite cycle, including the fixed point `0`. If proved, universal boundedness across all 524 classes reduces to a constant-time `O(1)` algebraic check in the unit-cost model—requiring no trajectory simulation or logarithm evaluation; for arbitrary-length inputs, bit complexity depends on input length.)*
 
 ---
 
