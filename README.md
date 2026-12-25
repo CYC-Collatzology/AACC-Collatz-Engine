@@ -40,7 +40,7 @@ This framework does not dispute those undecidability theorems. Instead, it isola
 
 * **Too coarse (`k = 1`, mod 2):** Merges deep sinks (`4n`, `≥ 2` halvings) with the unique shallow exit (`4n + 2`, `1` halving).
 * **Natural sweet spot (`k = 2`, mod 4):** Every odd return passes exclusively through `S₂ = {4n + 2}`, and a single halving reaches *both* odd doors (`4k + 1` and `4k + 3`), guaranteeing global connectivity and uniform odd-branch equipartition.
-* **Too fine (`k ≥ 3`, mod 8+):** Splits `4n + 2` into isolated one-way gates (`8n + 2 → {1, 5}`, `8n + 6 → {3, 7}`), allowing negative-drift rules to trap orbits on disconnected positive-drift residue islands.
+* **Too fine (`k ≥ 3`, mod 8+):** Splits `4n + 2` into isolated one-way gates (`8n + 2 → {1, 5}`, `8n + 6 → {3, 7}`), allowing rules with negative uniform-average drift to trap orbits on disconnected positive-drift residue islands.
 
 ---
 
@@ -76,7 +76,8 @@ Combining `ρ` with expansion yields the **Topological Drift Discriminant**:
 > **`Δ* = ½ log₂|N₁N₂| − ρ(C₁, C₂) ≠ 0`**
 
 * **Odd-Product Parity Barrier (`Δ* ≠ 0`):** Because `|N₁N₂|` is odd while `4^ρ ∈ {4, 16, 64}` is even, neutral drift is mathematically impossible.
-* **Exact 524 Negative-Drift Classes:** `Δ* < 0 ⟺ |N₁N₂| ≤ 63`, isolating exactly **524 signed multiplier–residue signature classes** globally (`131` per sign quadrant: `3` in Regime I, `36` in Regime II, `92` in Regime III), each spanning an infinite shift lattice `(p₁ + 4u, p₂ + 4v)`.
+
+* **Exact 524 Negative-Drift Classes:** `Δ* < 0 ⟺ |N₁N₂| < 4^ρ` (i.e., `|N₁N₂| ≤ 3, 15, 63` in Regimes I, II, III respectively, giving the global ceiling `|N₁N₂| ≤ 63`), isolating exactly **524 signed multiplier–residue signature classes** globally (`131` per sign quadrant: `3` in Regime I, `36` in Regime II, `92` in Regime III), each spanning an infinite shift lattice `(p₁ + 4u, p₂ + 4v)`.
 * **Chiral Fate Reversals:**
   * `ECF(3x − 1, 3x + 1)` (`ρ = 1, Δ* ≈ +0.585`, **Rocket Wall**) vs. `ECF(3x + 1, 3x − 1)` (`ρ = 3, Δ* ≈ −1.415`, **Black Hole Wall**), bracketing classic `3x + 1` (`ρ = 2, Δ* ≈ −0.415`) at their exact arithmetic mean.
   * `ECF(7x + 1, 9x + 1)` (`ρ = 3, Δ* ≈ −0.01136`, **Sharpest Cliff Edge**) vs. `ECF(9x + 1, 7x + 1)` (`ρ = 1, Δ* ≈ +1.989`, **Unconditional Rocket**).
@@ -91,7 +92,7 @@ Part II of the monograph proves unconditionally that for every system in all 524
 └──────────────────────────────────────────────────────────┘
 ```
 
-*(Under a deterministic map on `ℤ`, boundedness is equivalent to every orbit entering a finite cycle, including the fixed point `0`. If proved, universal boundedness across all 524 classes reduces to a constant-time `O(1)` algebraic check in the unit-cost model—requiring no trajectory simulation or logarithm evaluation; for arbitrary-length inputs, bit complexity depends on input length.)*
+*(Under a deterministic map on `ℤ`, boundedness is equivalent to every orbit entering a finite cycle, including the fixed point `0`. Note that deciding the sign of `Δ*` requires only a constant-time `O(1)` algebraic check in the unit-cost model—with no trajectory simulation or logarithm evaluation; for arbitrary-length inputs, bit complexity depends on input length. Only if the AACC Conjecture is proved would this `Δ* < 0` check certify universal boundedness across all 524 classes.)*
 
 ---
 
@@ -99,7 +100,9 @@ Part II of the monograph proves unconditionally that for every system in all 524
 
 Human intelligence and artificial intelligence are equally welcome: verify it, sharpen it, or break it.
 
-* **The Target:** Exhibit **one** rigorously certified unbounded integer orbit inside any of the **524 negative-drift signature classes** (`Δ* < 0`), or analytically construct a persistent zero-avoiding trajectory whose frequency bias defies the 2-adic stationary law indefinitely.
+* **Primary Target (Refuting AACC):** Exhibit **one** rigorously certified **unbounded** integer orbit (equivalently, an orbit that is **not eventually periodic**, never entering any finite cycle) inside any of the **524 negative-drift signature classes** (`Δ* < 0`).
+* **Stronger Target (Refuting 2-adic Stationary-Frequency Realization):** Analytically construct an infinite zero-avoiding trajectory—**not eventually periodic**, in any `Δ* ≠ 0` class—whose empirical odd-branch or halving frequencies fail to converge to the 2-adic stationary law.
+  * *Logical Distinction:* Finite cycles (and orbits that eventually enter them) trivially exhibit persistent frequency bias without refuting either target. Likewise, refuting the stronger stationary-frequency conjecture does not by itself refute AACC: by definition, refuting AACC requires an **unbounded** orbit inside a `Δ* < 0` class.
 * **Current Empirical Status:** Finite-horizon arbitrary-precision sweeps across all `131 / 131` first-quadrant negative-drift classes (`3,004`- and `12,004`-digit seeds), `100,001`-digit mixed-sign trajectories, `2,001`-bit 2-adic adversarial "pseudo-black-swans" on `ECF(7x + 1, 9x + 1)`, and Mersenne seeds up to `2^(10⁷) − 1` remain consistent with AACC without exception.
 * **Found a Candidate Counterexample?** Open a GitHub Issue specifying `(N₁, N₂, p₁, p₂)`, exact seed `x₀`, step horizon, and the SHA-256 cryptographic outcome record emitted by `AACC_Crucible_v6.10.cpp`.
 
