@@ -17,8 +17,6 @@ This repository hosts the arbitrary-precision verification engine (`AACC_Crucibl
 
 The central distinction is essential: negative statistical drift is not, by itself, a proof of universal boundedness. This framework separates a rigid, unconditional algebraic and 2-adic skeleton from the single open pointwise conjecture that remains.
 
-![Collatz Galaxy 8x8 Focus Phase Diagram](./collatz_galaxy_8x8_extended.png)
-
 ---
 
 ## 1. From an Isolated Puzzle to a Collatz Galaxy
@@ -98,6 +96,17 @@ Balancing multiplicative expansion (`½ log₂|N₁N₂|`) against stationary ha
 
 * **The Rocket and Black Hole Walls:** `ECF(3x − 1, 3x + 1)` has `ρ = 1` and `Δ* ≈ +0.585`, forcing unconditional odd-return expansion outside the trivial fixed points `±1`. Reversing the two branches to `ECF(3x + 1, 3x − 1)` yields `ρ = 3` and `Δ* ≈ −1.415`, forcing strict contraction outside the finite core. Classical `3x + 1` (`ρ = 2, Δ* ≈ −0.415`) sits at their exact arithmetic mean.
 * **The 7–9 Cliff Edge:** `ECF(7x + 1, 9x + 1)` sits in Regime III (`ρ = 3`) with `Δ* = ½ log₂(63) − 3 ≈ −0.011360`, lying razor-close to the negative-drift boundary. Simply swapping the two branches produces `ECF(9x + 1, 7x + 1)` in Regime I (`ρ = 1`) with `Δ* ≈ +1.989`. Identical multipliers and offsets can flip macroscopic drift solely through branch assignment.
+
+### Visual Map: The Collatz Galaxy Phase Diagram
+
+![Collatz Galaxy 8x8 Focus Phase Diagram](./collatz_galaxy_8x8_extended.png)
+
+*Figure 1 — An `8 × 8` focus slice (`3x ± 1` through `9x ± 1`) of the infinite Mod-4 Collatz Galaxy `Δ*` phase diagram in the first multiplier-sign quadrant.*
+
+* **Axes:** Each row selects the `S₁` branch rule (`x ≡ 1 mod 4`), and each column selects the `S₃` branch rule (`x ≡ 3 mod 4`).
+* **Cell Values & Colors:** Each cell displays the exact discriminant `Δ*` — **blue (`ND`, `Δ* < 0`)** for negative-drift systems and **pink (`PD`, `Δ* > 0`)** for positive-drift systems.
+* **Infinite Extension (`⋯` / `⋮`):** The lattice extends indefinitely in all directions across all four multiplier-sign quadrants, containing exactly `524` negative-drift signature classes globally.
+* **Highlighted Benchmarks:** Gold marks classic `3x + 1` (`−0.415`); blue (`BH`) and red (`ROCKET`) show the chiral Black Hole / Rocket reversal bracketing it; teal (`CLIFF`) marks the sharpest negative-drift edge `(7x + 1, 9x + 1)` at `−0.011`, contrasted against its dashed red swapped twin (`SWAP`) `(9x + 1, 7x + 1)` at `+1.989`.
 
 ### Constant-Operation Drift Classification
 
