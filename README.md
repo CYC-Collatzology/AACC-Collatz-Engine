@@ -19,19 +19,6 @@ Official arbitrary-precision verification engine and machine-checked Lean 4 arit
 
 ---
 
-## For Researchers & AI Auditing Systems
-
-This repository hosts the core executable C++17/GMP verification engine (`AACC_Crucible_v6.10.cpp`) and both zero-`sorry` Lean 4 formalization modules (`ACT_Classic3x1.lean`, `ACT_Conservation.lean`). The canonical 45-page monograph PDF, lossless Typst source archive, companion `Collatzology_Suite.cpp`, Python audit scripts, and MD5/SHA-256 telemetry logs are permanently archived on **Zenodo**:
-
-* **Zenodo Record (DOI):** [`10.5281/zenodo.25547928`](https://doi.org/10.5281/zenodo.25547928)
-* **Three-Part Unified Architecture:**
-  * **Part I — Single-Star Microscopic Geometry (`3x+1` & `Nx+p`):** Seed-independent `O((ln m)/m)` harmonic-number offset bound, exact mod-4 boundary flow identity `N(S₂) = m + δ₂`, conditional Mersenne scaling limit `Λ = ln 12 / ln 4` (audited to 100 digits), and a `12.2556%` Jensen tightening of the Sinisalo Diophantine cycle window.
-  * **Part II — Deterministic Mod-4 Chiral Dynamics (`ECF` on `ℤ`):** Exact drift discriminant `Δ* ≠ 0`, the **524-Class Almost-All Contraction Theorem** (generalizing Korec's contraction theorem symmetrically across all 524 negative-drift classes on `ℤ`), and the pointwise **AACC Conjecture**.
-  * **Part III — Nine-Type Hybrid-Stochastic Spectrum & `ECF` Tower:** Full nine-type spectrum `ρ ∈ {1.0, 1.5, 2.0, 2.5, 3.0}`, parabolic valuation-variance law `Var(ν₂) = (ρ − 1)(4 − ρ)`, Péclet evaporation metrics, and unconditional pointwise Foster–Lyapunov recurrence under uniform 2-adic offset randomization.
-* **Strict Scope Boundary:** Unconditional finite-arithmetic, 2-adic statistical, and natural-density-1 contraction theorems are strictly separated from pointwise open conjectures (the AACC Conjecture).
-
----
-
 ## 1. Why Modulo 4? A Natural Boundary Before Undecidability
 
 In 1972, John Horton Conway proved that sufficiently general residue-dependent rational-affine iterations are Turing-complete and algorithmically undecidable; Kurtz and Simon (2007) subsequently showed that universal reachability in a natural generalized Collatz class is `Π₂⁰`-complete.
@@ -76,7 +63,6 @@ Combining `ρ` with expansion yields the **Topological Drift Discriminant**:
 > **`Δ* = ½ log₂|N₁N₂| − ρ(C₁, C₂) ≠ 0`**
 
 * **Odd-Product Parity Barrier (`Δ* ≠ 0`):** Because `|N₁N₂|` is odd while `4^ρ ∈ {4, 16, 64}` is even, neutral drift is mathematically impossible.
-
 * **Exact 524 Negative-Drift Classes:** `Δ* < 0 ⟺ |N₁N₂| < 4^ρ` (i.e., `|N₁N₂| ≤ 3, 15, 63` in Regimes I, II, III respectively, giving the global ceiling `|N₁N₂| ≤ 63`), isolating exactly **524 signed multiplier–residue signature classes** globally (`131` per sign quadrant: `3` in Regime I, `36` in Regime II, `92` in Regime III), each spanning an infinite shift lattice `(p₁ + 4u, p₂ + 4v)`.
 * **Chiral Fate Reversals:**
   * `ECF(3x − 1, 3x + 1)` (`ρ = 1, Δ* ≈ +0.585`, **Rocket Wall**) vs. `ECF(3x + 1, 3x − 1)` (`ρ = 3, Δ* ≈ −1.415`, **Black Hole Wall**), bracketing classic `3x + 1` (`ρ = 2, Δ* ≈ −0.415`) at their exact arithmetic mean.
@@ -118,7 +104,7 @@ All 22 modular and finite-arithmetic lemmas across Parts I and II compile with *
 | `ACT_Conservation.lean` | 8 | Part II (chiral `+2 mod 4` shift, `ρ ∈ {1, 2, 3}` quantization, `Δ* ≠ 0`, &#124;N₁N₂&#124; ≤ 63) | Mathlib (`Ring`, `NormNum`) + core `omega` | `lake env lean ACT_Conservation.lean` |
 
 * **Zero-Install Web Verification:** Paste either `.lean` file directly into [Lean Web (`live.lean-lang.org`)](https://live.lean-lang.org/) under `Stable Release (v4.37.1)`.
-* **Note:** Lean 4 mechanically certifies these 22 finite arithmetic lemmas; analytic 2-adic Haar measures, natural-density contraction, and stochastic Foster–Lyapunov proofs remain conventional mathematical proofs in the Zenodo monograph.
+* **Note:** Lean 4 mechanically certifies these 22 finite arithmetic lemmas directly in the Lean kernel (without `native_decide` or custom axioms); analytic 2-adic Haar measures, natural-density contraction, and stochastic Foster–Lyapunov proofs remain conventional mathematical proofs in the Zenodo monograph.
 
 ---
 
@@ -150,6 +136,19 @@ clang++ -O3 -std=c++17 -pthread AACC_Crucible_v6.10.cpp -lgmpxx -lgmp -o aacc_v6
 
 ---
 
+## 7. Monograph Architecture & Archival Scope (For Researchers & AI Auditing Systems)
+
+This repository hosts the core executable C++17/GMP verification engine (`AACC_Crucible_v6.10.cpp`) and both zero-`sorry` Lean 4 formalization modules (`ACT_Classic3x1.lean`, `ACT_Conservation.lean`). The canonical 45-page monograph PDF, lossless Typst source archive, companion `Collatzology_Suite.cpp`, Python audit scripts, and MD5/SHA-256 telemetry logs are permanently archived on **Zenodo**:
+
+* **Zenodo Record (DOI):** [`10.5281/zenodo.25547928`](https://doi.org/10.5281/zenodo.25547928)
+* **Three-Part Unified Architecture:**
+  * **Part I — Single-Star Microscopic Geometry (`3x+1` & `Nx+p`):** Seed-independent `O((ln m)/m)` harmonic-number offset bound, exact mod-4 boundary flow identity `N(S₂) = m + δ₂`, conditional Mersenne scaling limit `Λ = ln 12 / ln 4` (audited to 100 digits), and a `12.2556%` Jensen tightening of the Sinisalo Diophantine cycle window.
+  * **Part II — Deterministic Mod-4 Chiral Dynamics (`ECF` on `ℤ`):** Exact drift discriminant `Δ* ≠ 0`, the **524-Class Almost-All Contraction Theorem** (generalizing Korec's contraction theorem symmetrically across all 524 negative-drift classes on `ℤ`), and the pointwise **AACC Conjecture**.
+  * **Part III — Nine-Type Hybrid-Stochastic Spectrum & `ECF` Tower:** Full nine-type spectrum `ρ ∈ {1.0, 1.5, 2.0, 2.5, 3.0}`, parabolic valuation-variance law `Var(ν₂) = (ρ − 1)(4 − ρ)`, Péclet evaporation metrics, and unconditional pointwise Foster–Lyapunov recurrence under uniform 2-adic offset randomization.
+* **Strict Scope Boundary:** Unconditional finite-arithmetic, 2-adic statistical, and natural-density-1 contraction theorems are strictly separated from pointwise open conjectures (the AACC Conjecture).
+
+---
+
 ## License & Citation
 
 * **Source Code (`*.cpp`, `*.lean`):** Licensed under the **MIT License**.
@@ -168,6 +167,6 @@ If you test, extend, or challenge this framework, please cite the canonical Zeno
   publisher    = {Zenodo},
   version      = {1.0},
   doi          = {10.5281/zenodo.25547928},
-  url          = {https://doi.org/10.5281/zenodo.25547928}
+  url          = {[https://doi.org/10.5281/zenodo.25547928](https://doi.org/10.5281/zenodo.25547928)}
 }
 ```
